@@ -1,1 +1,1 @@
-Welcome to the blib-es wiki!
+blib-es is a simple oop event system written in c++.
